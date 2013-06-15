@@ -34,7 +34,8 @@ On the other hand, it depends on the quality requirements (like precision-recall
 ***
 
 * *Question:* Why are Haar or Haar like features assumed to be better than HOG features for a face detection problem?
-* *Answer:* Haar-like features with a Boosting classifier are a good choice to match patterns of combined bright and dark areas (like a face in grayscale mode, see images [http://www.cognotics.com/opencv/servo_2007_series/part_2/sidebar.html](http://www.cognotics.com/opencv/servo_2007_series/part_2/sidebar.html), Figure 4).
+* *Answer:* I think it is difficult to say which method is best in general, in my opinion it strongly depends on the requirements which methods suits best. 
+Haar-like features with a Boosting classifier are a good choice to match patterns of combined bright and dark areas (like a face in grayscale mode, see images [http://www.cognotics.com/opencv/servo_2007_series/part_2/sidebar.html](http://www.cognotics.com/opencv/servo_2007_series/part_2/sidebar.html), Figure 4).
 HOG features are sensitive to distributions of localized oriented gradients. Therefore HOG is well-suited to detect shapes. HOG may be also used for face detection, but I think it is currently primarily used for person detection.  
     1. I assume that Haar-like features may be able to better resemble the intrinsic face features (like eyes and nose, which seem to be prominent /rich in contrast in Haar feature space) due to the sensitivity of the Haar-like features.   
     * Additionally, since the Boosting cascade terminates the calculation early for a non-matching (face) candidate (see also [http://www.cognotics.com/opencv/servo_2007_series/part_2/sidebar.html](http://www.cognotics.com/opencv/servo_2007_series/part_2/sidebar.html), Figure 3), it may save computing resources for many non-matching candidates in comparison to the linear HOG classifier.
