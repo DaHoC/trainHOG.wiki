@@ -28,11 +28,11 @@ What this program basically does:
 
 == Preparations ==
 
- 1. Download my example program source code from [[http://github.com/DaHoC/trainHOG]], especially main.cpp and svmlight/svmlight.h or grab the source code from: [[attachment:trainHOG.zip]]
+ 1. Download my example program source code from [[http://github.com/DaHoC/trainHOG]], especially main.cpp and svmlight/svmlight.h or grab the source code from: [[https://github.com/DaHoC/trainHOG/archive/master.zip]]
  2. Download recent SVMlight version from [[http://svmlight.joachims.org/]] (I used version 6.02).
  3. Get positive and negative sample images, e.g. you can obtain the INRIA positive person training dataset from [[http://pascal.inrialpes.fr/data/human/]]. Put them into the example program folders pos/ and neg/ for positive and negative training images respectively.
  4. Extract the SVMlight files into folder svmlight/ alongside svmlight.h wrapper, such that it looks like on the image:
-  {{http://imageshack.us/a/img811/3137/filestructuresvmlight.png}}
+  [[http://imageshack.us/a/img811/3137/filestructuresvmlight.png]]
  5. Now you should be able to compile the code, either using a IDE or issue following commands in a Linux shell in the example program base dir:
 <pre>
 g++ `pkg-config --cflags opencv` -c -g -MMD -MP -MF main.o.d -o main.o main.cpp
