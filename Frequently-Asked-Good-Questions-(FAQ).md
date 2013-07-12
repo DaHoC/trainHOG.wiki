@@ -4,7 +4,7 @@
 
 * *Question:* I have training images of size different than 64px * 128px and get an error like `Error: Image 'neg/xxx.png' dimensions (320 x 240) do not match HOG window size (64 x 128)!`
 * *Answer:* The default training image size is 64 x 128 px, as also used in the underlying paper by Dalal and Triggs.
-If you want to use other image dimensions, you have to adjust the HOG parameters such as training / detection window size (e.g. put `hog.winSize = Size(320, 240);` and other parameters somewhere after `HOGDescriptor hog;`). This is untested and has strong effects on the winstride, blocksize, cellsize, etc. which may cause the program to return unusable/bad results or even crash.
+If you want to use other image dimensions, you have to adjust the HOG parameters such as training / detection window size (e.g. put `hog.winSize = Size(320, 240);` and other parameters somewhere after `HOGDescriptor hog;`). This is untested and has strong effects as winstride, blocksize, cellsize, etc. depend on the window size, which may cause the program to return unusable/bad results or even crash.
 If you want to get started quickly, I recommend testing your code by resizing /cropping your images to match 64x128px, you can easily automate this using Imagemagick / Irfanview or directly in openCV.
 Note that the objects you want to detect need to be roughly at the same location and have the same size in the images for detection to work properly, so that the training algorithm is able to abstract common underlying feature patterns.
 
