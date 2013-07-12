@@ -188,7 +188,7 @@ Jan Hendriks (dahoc3150 [at] yahoo.com)
 
 == Personal note ==
 
-Keep up the free and Open Source spirit, this is my way to give back something to the great OpenCV community. {OK}
+Keep up the free and Open Source spirit, this is my way to give back something to the great OpenCV community.
 
 Open Source lives from people sharing their knowledge and experience, so if you have something to share (especially regarding this program), share it!
 
