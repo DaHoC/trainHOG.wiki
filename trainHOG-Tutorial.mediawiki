@@ -184,7 +184,7 @@ int main(int argc, char** argv) {
 
 == Contact ==
 
-Jan Hendriks (dahoc3150 [at] yahoo.com)
+Jan Hendriks (dahoc3150 [at] gmail.com)
 
 == Personal note ==
 
