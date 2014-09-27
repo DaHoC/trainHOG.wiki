@@ -10,6 +10,10 @@ Note that the objects you want to detect need to be roughly at the same location
 
 ***
 
+* *Question:* I get Debug Assertion Failure, `Expression: _CrtIsValidHeapPointer(pUserData)`, what to do?
+* *Answer:* This seems to be caused by a change in your tool collection (such as compiler) when mixing libraries compiled with the old and new compiler (opencv lib, svm libs, stdlibs, etc.). Try doing a `make clean` on the project. If you compiled openCV from source before updating e.g. the compiler, try cleaning and recompiling openCV.
+
+***
 * *Question:* How do I compile and run the code in another operating system than Linux?
 * *Answer:* The provided code should run in Windows with minor modifications such as adding dirent header (`dirent.h`) to "Microsoft Visual Studio 9.0\VC\include" folder if you develop using Visual Studio as I have been told.
 I however do not provide Windows code because I wrote this program in an educational scope, where Windows is not suited because it hides too much of the processes/functionality which I needed to comprehend thoroughly (especially the Kinect-related functionality).
