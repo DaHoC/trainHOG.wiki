@@ -65,7 +65,7 @@ If it is not, please don't hesitate to send me an e-Mail.
 
 You can find the source code at my git repository [[http://github.com/DaHoC/trainHOG]].
 The code is a bit too lengthy to completely paste it on this page, but here goes the important part:
-<pre>
+```cpp
 /**
  * Main program entry point
  * @param argc
@@ -180,7 +180,7 @@ int main(int argc, char** argv) {
 
     return EXIT_SUCCESS;
 }
-</pre>
+```
 
 == Contact ==
 
