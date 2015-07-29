@@ -201,3 +201,5 @@ Use at your own risk.
 Feel free to use it as draft, I would be glad it you would send me a note that you are using it.
 
 For used third-party software, refer to their respective terms of use and licensing.
+
+I decided to put this piece of software under the (rather open) Apache 2.0 license.
