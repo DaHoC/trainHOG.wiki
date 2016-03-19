@@ -191,7 +191,7 @@ Keep up the free and Open Source spirit, this is my way to give back something t
 
 Open Source lives from people sharing their knowledge and experience, so if you have something to share (especially regarding this program), share it!
 
-== The boring legal stuff ==
+== License / legal stuff ==
 
 This program is to be used as an example and is provided on an "as-is" basis without any warranties of any kind, either express or implied.
 
